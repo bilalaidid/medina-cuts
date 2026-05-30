@@ -1,0 +1,62 @@
+.title {
+
+     text-align: center;
+    color: #1B2A4A;
+    border: 2px solid #DDDDDD;
+    border-radius: 30px;
+    padding: 10px 0px;
+
+}
+
+.paragraph {
+    max-width: fit-content;
+    color: #2d2d2d;
+}
+
+.how2 {
+    margin-top: 20px;
+}
+
+.section {
+
+    padding: 30px;
+}
+
+.banner {
+    width: 100%
+;}
+
+body {
+    background-color: #F5F5F5;
+}
+
+button{
+    color: #FFFFFF;
+    background-color: #C9A84C;
+    border: 2px solid #DDDDDD;
+     border-radius: 30px;
+  padding: 15px;
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.services-container {
+
+    display: flex;
+    justify-content: space-evenly;
+    padding-left: 15px;
+    padding-bottom: 15px;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.service-card {
+    background-color: #C9A84C;
+    border: 2px solid #1B2A4A;
+    border-radius: 10px;
+    padding: 20px;
+    color: #FFFFFF;
+    list-style: none;
+}
